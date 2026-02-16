@@ -1,0 +1,1 @@
+function palabrasANumeros(arr){ var d={cero:0,uno:1,dos:2,tres:3,cuatro:4,cinco:5,seis:6,siete:7,ocho:8,nueve:9}; var r=[]; for(var i=0;i<arr.length;i++){ if(d[arr[i]]==undefined){ r.push(-1) } else { r.push(d[arr[i]]) } } return r; }

@@ -1,0 +1,1 @@
+function password(t){ t=t.toLowerCase(); var r=""; for(var i=0;i<t.length;i++){ var c=t[i]; if(c==" "){} else if(c=="a"){r+="4"} else if(c=="e"){r+="3"} else if(c=="i"){r+="1"} else if(c=="o"){r+="0"} else {r+=c} } return r; }
